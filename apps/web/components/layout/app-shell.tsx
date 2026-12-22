@@ -11,7 +11,6 @@ import { useBranch } from "@/hooks/use-branch";
 import { useDisplaySettings } from "@/hooks/use-settings";
 import { StaffCurrencyContext } from "@/hooks/use-staff-format";
 import { cn } from "@/lib/utils";
-import { BrandFooter } from "./brand-footer";
 import { BranchSwitcher } from "./branch-switcher";
 import { LanguageSwitcher } from "./language-switcher";
 import { Logo } from "./logo";
@@ -110,7 +109,6 @@ export function AppShell({
           <div className="flex-1 overflow-y-auto py-2">
             <SidebarNav user={user} collapsed={!expanded} />
           </div>
-          <BrandFooter collapsed={!expanded} />
         </div>
       </aside>
 
@@ -127,7 +125,6 @@ export function AppShell({
           <div className="flex-1 overflow-y-auto py-2">
             <SidebarNav user={user} onNavigate={() => setMobileOpen(false)} />
           </div>
-          <BrandFooter />
         </SheetContent>
       </Sheet>
 
